@@ -11,15 +11,13 @@
 
 ## 설치
 ### LauncherNow로 (가장 쉬움)
-[LauncherNow](https://kgy9948.github.io/LauncherNow/) 1.7.0 이상에서 TINP의 **설치**를 누르고, 쓰는 마인크래프트 런처(공식 · Prism · MultiMC · CurseForge · Modrinth 등)와 인스턴스를 고르면 됩니다. 리소스팩은 그 세계에서만 켜지고, 업데이트해도 플레이 기록은 그대로입니다.
+[LauncherNow](https://kgy9948.github.io/LauncherNow/) 1.7.1 이상에서 TINP의 **설치**를 누르고, 쓰는 마인크래프트 런처(공식 · Prism · MultiMC · CurseForge · Modrinth 등)와 인스턴스를 고르면 됩니다. 리소스팩은 그 세계에서만 켜지고, 업데이트해도 플레이 기록은 그대로입니다.
 
 ### 직접
-마인크래프트 버전과 언어가 맞는 파일 두 개를 [릴리스](../../releases/latest)에서 받으세요.
+1. [릴리스](../../releases/latest)에서 마인크래프트 버전과 언어가 맞는 `TINP-<버전>-mc26.3-ko-world.zip`을 받습니다.
+2. 압축을 풀어 나온 `TINP_World` 폴더를 게임 폴더의 `saves`에 넣으면 끝입니다. 리소스팩은 이 세계를 열 때 저절로 켜집니다.
 
-| 파일 | 넣는 곳 |
-|---|---|
-| `TINP-<버전>-mc26.3-ko-world.zip` | 압축을 풀어 나온 `TINP_World` 폴더를 게임 폴더의 `saves`에 |
-| `TINP-<버전>-mc26.3-ko-resourcepack.zip` | 압축을 풀지 말고 `resourcepacks`에 넣은 뒤 옵션 → 리소스 팩에서 켜기 |
+`…-resourcepack.zip`은 세계를 직접 만들거나 멀티플레이에 참가할 때만 필요합니다. 압축을 풀지 말고 `resourcepacks`에 넣은 뒤 옵션 → 리소스 팩에서 켜세요.
 
 싱글플레이에서 **TINP** 세계를 열면 로비에서 시작합니다. 처음이면 로비의 📘 튜토리얼부터 해 보세요. 친구와 할 때는 모두 리소스팩을 켜야 합니다.
 
@@ -69,12 +67,14 @@ python gen/bombcheck.py    # 돌파전 구역 · 진영 검사
 ## English
 229 weapons, 162 skills, 295 augments and passives, 59 maps, and bots. Play alone or with friends.
 
-**Install with LauncherNow (easiest).** In [LauncherNow](https://kgy9948.github.io/LauncherNow/) 1.7.0 or later, press **Install** on TINP and choose your Minecraft launcher (official, Prism, MultiMC, CurseForge, Modrinth and more) and instance. The resource pack turns on only in that world, and updates keep your progress.
+**Install with LauncherNow (easiest).** In [LauncherNow](https://kgy9948.github.io/LauncherNow/) 1.7.1 or later, press **Install** on TINP and choose your Minecraft launcher (official, Prism, MultiMC, CurseForge, Modrinth and more) and instance. The resource pack turns on only in that world, and updates keep your progress.
 
-**Install by hand.** From the [latest release](../../releases/latest), download two files that match your Minecraft version and language:
+**Install by hand.**
 
-1. Unzip `TINP-<version>-mc26.3-en-world.zip` and put the `TINP_World` folder into `saves`.
-2. Put `TINP-<version>-mc26.3-en-resourcepack.zip` into `resourcepacks` without unzipping it, and turn it on in Options → Resource Packs.
+1. From the [latest release](../../releases/latest), download `TINP-<version>-mc26.3-en-world.zip` for your Minecraft version and language.
+2. Unzip it and put the `TINP_World` folder into `saves`. That is all: the resource pack turns on by itself when you open this world.
+
+You need `…-resourcepack.zip` only if you build your own world or join someone else's game. Put it into `resourcepacks` without unzipping it and turn it on in Options → Resource Packs.
 
 Open the **TINP** world. You start in the lobby; the 📘 tutorial is a good first stop. In multiplayer, everyone needs the resource pack.
 
